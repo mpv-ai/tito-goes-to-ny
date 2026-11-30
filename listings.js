@@ -1,8 +1,8 @@
 window.TITO_DATA = {
   "title": "Tito Goes to NY",
   "tagline": "Downtown, 2 or 3 roommates, max $2,500 each",
-  "updated": "2026-11-26T08:10:00-05:00",
-  "updatedLabel": "26 Nov 2026, 8:10 AM ET",
+  "updated": "2026-11-30T08:10:00-05:00",
+  "updatedLabel": "30 Nov 2026, 8:10 AM ET",
   "perPerson": 2500,
   "empty": "Nothing in this filter.",
   "listings": [
@@ -256,8 +256,8 @@ window.TITO_DATA = {
     {
       "id": "322-w-11th-st-6",
       "name": "322 West 11th Street #6",
-      "headline": "West Village 3BR at $7,495 in the same building as the old #17",
-      "rent": 7495,
+      "headline": "West Village 3BR at $6,300 in the same building as the old #17",
+      "rent": 6300,
       "address": "322 W 11th St #6, New York, NY 10014",
       "neighborhood": "West Village",
       "beds": 3,
@@ -268,7 +268,7 @@ window.TITO_DATA = {
       "ref": "listing_id 65737443 · /listings/30040234p · listing_status 1 · listed 7 Nov 2026 · verified 12 Nov 2026",
       "url": "https://www.zumper.com/listings/30040234p/3-bedroom-west-village-new-york-ny",
       "photo": "photos/322-w-11th-st-6.jpg",
-      "why": "$2,498 each. Sunny 3-bedroom at 322 West 11th Street, in the heart of the West Village. Hardwood and dishwasher. A rare under-cap West Village 3BR after #17 went inactive.",
+      "why": "$2,100 each. Sunny 3-bedroom at 322 West 11th Street, in the heart of the West Village. Hardwood and dishwasher. A rare under-cap West Village 3BR after #17 went inactive.",
       "note": "Copy is short. Tour or ask for a video to confirm all three rooms and that the photos match unit #6. One bath for three roommates.",
       "added": "12 Nov 2026"
     },
@@ -446,8 +446,8 @@ window.TITO_DATA = {
     {
       "id": "first-ave-6a-3br",
       "name": "First Avenue #6-A 3BR",
-      "headline": "Gut-renovated 3BR / 1BA, doorman and gym, at $7,200",
-      "rent": 7200,
+      "headline": "Gut-renovated 3BR / 1BA, doorman and gym, at $7,190",
+      "rent": 7190,
       "address": "1st Ave #6-A (near E 14th St), New York, NY 10009",
       "neighborhood": "East Village",
       "beds": 3,
