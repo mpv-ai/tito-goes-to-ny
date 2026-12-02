@@ -1,8 +1,8 @@
 window.TITO_DATA = {
   "title": "Tito Goes to NY",
   "tagline": "Downtown, 2 or 3 roommates, max $2,500 each",
-  "updated": "2026-11-30T08:10:00-05:00",
-  "updatedLabel": "30 Nov 2026, 8:10 AM ET",
+  "updated": "2026-12-02T08:10:00-05:00",
+  "updatedLabel": "2 Dec 2026, 8:10 AM ET",
   "perPerson": 2500,
   "empty": "Nothing in this filter.",
   "listings": [
@@ -81,25 +81,6 @@ window.TITO_DATA = {
       "why": "$2,150 each. EV / Union Square edge. Pets.",
       "note": "Confirm both rooms are real bedrooms, not a flex.",
       "added": "23 Aug 2026"
-    },
-    {
-      "id": "243-e-2nd-st-2b",
-      "name": "243 East 2nd Street #2B",
-      "headline": "True queen-bed 2BR / 1BA at $4,500 - in-unit laundry",
-      "rent": 4500,
-      "address": "243 E 2nd St #2B, New York, NY 10009",
-      "neighborhood": "East Village",
-      "beds": 2,
-      "baths": 1,
-      "sqft": null,
-      "available": "Tours 31 Aug–3 Sep",
-      "source": "Zumper",
-      "ref": "address page · datePosted 22 Mar 2025 · dateModified 29 Aug 2026 · updated 11 hours ago",
-      "url": "https://www.zumper.com/address/243-e-2nd-st-new-york-ny-10009-usa",
-      "photo": "photos/243-e-2nd-st-2b.jpg",
-      "why": "Best new 2BR this morning. Live address page at $4,500. Copy names both bedrooms (queen + desk + dresser + closet each), fully separate kitchen and dining, in-unit W/D, gut-renovated walk-up, virtual doorman. $2,250 each.",
-      "note": "Stale-date risk: datePosted 22 Mar 2025. Zumper page is live this morning with a price and tour dates. Call before touring. No dedicated /listings/ URL.",
-      "added": "29 Aug 2026"
     },
     {
       "id": "630-e-9th-st-20",
@@ -484,8 +465,8 @@ window.TITO_DATA = {
     {
       "id": "72-university-pl-3w",
       "name": "72 University Place #3W",
-      "headline": "Renovated 2BR / 1BA by Union Square at $4,995",
-      "rent": 4995,
+      "headline": "Renovated 2BR / 1BA by Union Square at $4,900",
+      "rent": 4900,
       "address": "72 University Pl #3W, New York, NY 10003",
       "neighborhood": "Greenwich Village",
       "beds": 2,
