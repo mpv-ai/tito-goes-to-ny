@@ -1,8 +1,8 @@
 {
   "title": "Tito Goes to NY",
   "tagline": "Downtown, 2 or 3 roommates, max $2,500 each",
-  "updated": "2026-12-03T08:08:00-05:00",
-  "updatedLabel": "3 Dec 2026, 8:08 AM ET",
+  "updated": "2026-12-04T07:55:00-05:00",
+  "updatedLabel": "4 Dec 2026, 7:55 AM ET",
   "perPerson": 2500,
   "empty": "Nothing in this filter.",
   "listings": [
@@ -427,8 +427,8 @@
     {
       "id": "first-ave-6a-3br",
       "name": "First Avenue #6-A 3BR",
-      "headline": "Gut-renovated 3BR / 1BA, doorman and gym, at $7,190",
-      "rent": 7190,
+      "headline": "Gut-renovated 3BR / 1BA, doorman and gym, at $7,100",
+      "rent": 7100,
       "address": "1st Ave #6-A (near E 14th St), New York, NY 10009",
       "neighborhood": "East Village",
       "beds": 3,
@@ -612,25 +612,6 @@
       "photo": "photos/328-e-14th-st-30.jpg",
       "why": "$2,400 each. Top-floor 2BR on East 14th between First and Second, near the L at 1st Ave and Union Square. No fee, heat and hot water included per the Manhattan Realty Group copy.",
       "note": "Same building as #17. Listing copy is thin, so confirm both rooms are real bedrooms on a tour. Also posted by a second agency as '2nd Ave/E 14th St' (RentHop 77524828).",
-      "added": "3 Dec 2026"
-    },
-    {
-      "id": "325-e-5th-st-d4",
-      "name": "325 East 5th Street #D4",
-      "headline": "2BR / 1BA with W/D and dishwasher at $4,995",
-      "rent": 4995,
-      "address": "325 E 5th St #D4, New York, NY 10003",
-      "neighborhood": "East Village",
-      "beds": 2,
-      "baths": 1,
-      "sqft": null,
-      "available": "Available now (price cut 23 Nov 2026)",
-      "source": "MNS (Nathan Holland); also Realtor.com, LineCity",
-      "ref": "mns-240983",
-      "url": "https://www.mns.com/details/240983/rental/east+village/manhattan",
-      "photo": "photos/325-e-5th-st-d4.jpg",
-      "why": "$2,498 each. Two-bedroom with in-unit washer/dryer, dishwasher, hardwood floors and exposed brick on East 5th between First and Second Ave. Price dropped from $5,295 to $4,995.",
-      "note": "Pre-war walk-up. Photo is the building exterior. Listing copy is brief, so confirm layout and both bedrooms on a tour.",
       "added": "3 Dec 2026"
     }
   ]
