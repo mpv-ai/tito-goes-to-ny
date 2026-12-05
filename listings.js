@@ -1,8 +1,8 @@
 window.TITO_DATA = {
   "title": "Tito Goes to NY",
   "tagline": "Downtown, 2 or 3 roommates, max $2,500 each",
-  "updated": "2026-12-04T07:55:00-05:00",
-  "updatedLabel": "4 Dec 2026, 7:55 AM ET",
+  "updated": "2026-12-05T08:10:00-05:00",
+  "updatedLabel": "5 Dec 2026, 8:10 AM ET",
   "perPerson": 2500,
   "empty": "Nothing in this filter.",
   "listings": [
@@ -254,25 +254,6 @@ window.TITO_DATA = {
       "added": "12 Nov 2026"
     },
     {
-      "id": "44-avenue-b-6-3r",
-      "name": "44 Avenue B #6-3R",
-      "headline": "Renovated 3BR / 1.5BA at the $7,500 cap - balcony + in-unit W/D",
-      "rent": 7500,
-      "address": "44 Avenue B #6-3R, New York, NY 10009",
-      "neighborhood": "East Village",
-      "beds": 3,
-      "baths": 1.5,
-      "sqft": null,
-      "available": "15 Nov 2026",
-      "source": "Zumper / avail · Samantha Z",
-      "ref": "listing_id 65281654 · /listings/29214585p · listing_status 1 · listed 5 Nov 2026 · verified 12 Nov 2026 · previously dropped 6 Oct when ask hit $8,000",
-      "url": "https://www.zumper.com/listings/29214585p/3-bedroom-east-village-new-york-ny",
-      "photo": "photos/44-avenue-b-6-3r.jpg",
-      "why": "$2,500 each. Back under the cap after the 6 Oct jump to $8,000. Renovated 3-bedroom, 1.5-bath with a stainless kitchen, in-unit W/D, hardwood, high ceilings, exposed brick, a deco fireplace, and a private balcony.",
-      "note": "Same unit that was on the board before the over-cap drop. Confirm the third bedroom on a tour.",
-      "added": "12 Nov 2026"
-    },
-    {
       "id": "103-avenue-a-31",
       "name": "103 Avenue A #31",
       "headline": "Prewar 3BR / 1BA in Alphabet City at $6,999, king and queen bedrooms",
@@ -444,25 +425,6 @@ window.TITO_DATA = {
       "added": "22 Nov 2026"
     },
     {
-      "id": "44-avenue-b-12",
-      "name": "44 Avenue B #12",
-      "headline": "Penthouse 3BR / 1.5BA duplex with private roof deck at $7,500",
-      "rent": 7500,
-      "address": "44 Avenue B #12, New York, NY 10009",
-      "neighborhood": "East Village",
-      "beds": 3,
-      "baths": 1.5,
-      "sqft": 1100,
-      "available": "Listed live 22 Nov 2026",
-      "source": "Realtor.com / Avail; also Keller Williams NYC on RentHop ($7,495)",
-      "ref": "61696591",
-      "url": "https://www.realtor.com/rentals/details/44-Avenue-B-12_New-York_NY_10009_M92845-91155",
-      "why": "Top-floor duplex with its own roof deck, skylight, in-unit washer/dryer, across from Tompkins Square Park.",
-      "note": "Same building as 44 Avenue B #6-3R. Bedroom up a spiral staircase; check the third room size.",
-      "photo": "photos/44-avenue-b-12.jpg",
-      "added": "22 Nov 2026"
-    },
-    {
       "id": "72-university-pl-3w",
       "name": "72 University Place #3W",
       "headline": "Renovated 2BR / 1BA by Union Square at $4,900",
@@ -613,6 +575,44 @@ window.TITO_DATA = {
       "why": "$2,400 each. Top-floor 2BR on East 14th between First and Second, near the L at 1st Ave and Union Square. No fee, heat and hot water included per the Manhattan Realty Group copy.",
       "note": "Same building as #17. Listing copy is thin, so confirm both rooms are real bedrooms on a tour. Also posted by a second agency as '2nd Ave/E 14th St' (RentHop 77524828).",
       "added": "3 Dec 2026"
+    },
+    {
+      "id": "242-e-10th-st-8",
+      "name": "242 East 10th Street #8",
+      "headline": "2BR / 1BA, utilities included, at $4,150",
+      "rent": 4150,
+      "address": "242 E 10th St #8, New York, NY 10003",
+      "neighborhood": "East Village",
+      "beds": 2,
+      "baths": 1,
+      "sqft": null,
+      "available": "Check availability (Realtor.com)",
+      "source": "Corcoran (Francesca Conejero) via Realtor.com; also on Corcoran East Village search",
+      "ref": "M35026-72200",
+      "url": "https://www.realtor.com/rentals/details/242-E-10th-St-Apt-8_New-York_NY_10003_M35026-72200",
+      "photo": "photos/242-e-10th-st-8.jpg",
+      "why": "$2,075 each. Lowest true-address 2BR on the board. Two private bedrooms with a virtual doorman, hardwood floors, utilities included per the listing copy. Between First Ave and Avenue A.",
+      "note": "Corcoran detail page was blocked when checked. Confirmed live on Realtor.com (for rent) and the Corcoran rent search on 5 Dec 2026. Confirm both bedrooms and availability on a tour.",
+      "added": "5 Dec 2026"
+    },
+    {
+      "id": "242-e-10th-st-17",
+      "name": "242 East 10th Street #17",
+      "headline": "Renovated 2BR / 1BA, pre-war walk-up, at $4,700",
+      "rent": 4700,
+      "address": "242 E 10th St #17, New York, NY 10003",
+      "neighborhood": "East Village",
+      "beds": 2,
+      "baths": 1,
+      "sqft": null,
+      "available": "Check availability (Realtor.com)",
+      "source": "Corcoran (Francesca Conejero) via Realtor.com; also on Corcoran East Village search",
+      "ref": "M37491-77514",
+      "url": "https://www.realtor.com/rentals/details/242-E-10th-St-Apt-17_New-York_NY_10003_M37491-77514",
+      "photo": "photos/242-e-10th-st-17.jpg",
+      "why": "$2,350 each. Renovated pre-war walk-up 2BR with hardwood floors, modern kitchen and natural light, listed by Corcoran.",
+      "note": "Corcoran detail page was blocked when checked. Confirmed live on Realtor.com (for rent) and the Corcoran rent search on 5 Dec 2026. Confirm both bedrooms and availability on a tour.",
+      "added": "5 Dec 2026"
     }
   ]
 };
