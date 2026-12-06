@@ -1,8 +1,8 @@
 window.TITO_DATA = {
   "title": "Tito Goes to NY",
   "tagline": "Downtown, 2 or 3 roommates, max $2,500 each",
-  "updated": "2026-12-05T08:10:00-05:00",
-  "updatedLabel": "5 Dec 2026, 8:10 AM ET",
+  "updated": "2026-12-06T08:05:06-05:00",
+  "updatedLabel": "6 Dec 2026, 8:05 AM ET",
   "perPerson": 2500,
   "empty": "Nothing in this filter.",
   "listings": [
@@ -408,8 +408,8 @@ window.TITO_DATA = {
     {
       "id": "first-ave-6a-3br",
       "name": "First Avenue #6-A 3BR",
-      "headline": "Gut-renovated 3BR / 1BA, doorman and gym, at $7,100",
-      "rent": 7100,
+      "headline": "Gut-renovated 3BR / 1BA, doorman and gym, at $7,195",
+      "rent": 7195,
       "address": "1st Ave #6-A (near E 14th St), New York, NY 10009",
       "neighborhood": "East Village",
       "beds": 3,
@@ -520,25 +520,6 @@ window.TITO_DATA = {
       "added": "22 Nov 2026"
     },
     {
-      "id": "11-waverly-pl-9",
-      "name": "11 Waverly Place #9",
-      "headline": "Doorman elevator 3BR / 1BA by Washington Square at $6,800",
-      "rent": 6800,
-      "address": "11 Waverly Pl #9, New York, NY 10003",
-      "neighborhood": "Greenwich Village",
-      "beds": 3,
-      "baths": 1,
-      "sqft": 800,
-      "available": "Inquire (updated 18 Nov 2026)",
-      "source": "Realtor.com / Piere Michel (Jedidiah Lopez); also on Craigslist and Zumper",
-      "ref": "65247654",
-      "url": "https://www.realtor.com/rentals/details/11-Waverly-Pl-9_New-York_NY_10003_M91911-26976",
-      "why": "Rare doorman, elevator and laundry building on Waverly between Mercer and Greene, $2,267 each.",
-      "note": "Only 800 sqft for three bedrooms and photos are model finishes, not the unit. Tour before deciding.",
-      "photo": "photos/11-waverly-pl-9.jpg",
-      "added": "22 Nov 2026"
-    },
-    {
       "id": "441-e-12th-st-1f",
       "name": "441 E 12th Street #1F",
       "headline": "No-fee 3BR / 1BA, one flight up, at $6,500",
@@ -613,6 +594,44 @@ window.TITO_DATA = {
       "why": "$2,350 each. Renovated pre-war walk-up 2BR with hardwood floors, modern kitchen and natural light, listed by Corcoran.",
       "note": "Corcoran detail page was blocked when checked. Confirmed live on Realtor.com (for rent) and the Corcoran rent search on 5 Dec 2026. Confirm both bedrooms and availability on a tour.",
       "added": "5 Dec 2026"
+    },
+    {
+      "id": "281-e-7th-st-3c",
+      "name": "281 East 7th Street #3C",
+      "headline": "True 2BR / 1BA, Alphabet City walk-up, at $4,695",
+      "rent": 4695,
+      "address": "281 E 7th St #3C, New York, NY 10009",
+      "neighborhood": "East Village",
+      "beds": 2,
+      "baths": 1,
+      "sqft": null,
+      "available": "Jan 5-15, 2027",
+      "source": "City Connections Realty (Ana Djukovic) via RentHop",
+      "ref": "77536785",
+      "url": "https://www.renthop.com/listings/281-e-7th-street-apt-3c/3c/77536785",
+      "photo": "photos/281-e-7th-st-3c.jpg",
+      "why": "$2,348 each. Listing says a true two bedroom, both bedrooms fit a full or queen bed with full closets, eat-in kitchen, dishwasher, no fee, 12 month lease, pets allowed.",
+      "note": "Live on RentHop, posted 5 Dec 2026. City Connections also lists it as 283 E 7th #3C (same price), so confirm the exact building on a tour. Photo is a small RentHop thumbnail.",
+      "added": "6 Dec 2026"
+    },
+    {
+      "id": "401-e-13th-st-5w",
+      "name": "401 East 13th Street #5W",
+      "headline": "Freshly updated 3BR / 1BA at E 13th and First Ave, $7,200",
+      "rent": 7200,
+      "address": "401 E 13th St #5W, New York, NY 10009",
+      "neighborhood": "East Village",
+      "beds": 3,
+      "baths": 1,
+      "sqft": null,
+      "available": "Feb 1, 2027",
+      "source": "Metropolitan Property Group (Gerry Belizaire) via RentHop and Realtor.com",
+      "ref": "77542438",
+      "url": "https://www.renthop.com/listings/401-east-13th-street/5w/77542438",
+      "photo": "photos/401-e-13th-st-5w.jpg",
+      "why": "$2,400 each. Three well-proportioned bedrooms, open kitchen, no fee, corner of E 13th and First Ave, one block to the L.",
+      "note": "Live on RentHop (posted 5 Dec 2026) and Realtor.com (updated 6 Dec 2026). Several other brokers repost the same unit at the same $7,200. Close to the $7,500 cap, one bath for three. Confirm layout on a tour.",
+      "added": "6 Dec 2026"
     }
   ]
 };
