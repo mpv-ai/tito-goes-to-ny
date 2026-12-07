@@ -1,8 +1,8 @@
 window.TITO_DATA = {
   "title": "Tito Goes to NY",
   "tagline": "Downtown, 2 or 3 roommates, max $2,500 each",
-  "updated": "2026-12-06T08:05:06-05:00",
-  "updatedLabel": "6 Dec 2026, 8:05 AM ET",
+  "updated": "2026-12-07T08:05:00-05:00",
+  "updatedLabel": "7 Dec 2026, 8:05 AM ET",
   "perPerson": 2500,
   "empty": "Nothing in this filter.",
   "listings": [
@@ -460,25 +460,6 @@ window.TITO_DATA = {
       "why": "$2,250 each in the heart of the East Village near the F at 2nd Ave, central air, pet friendly.",
       "note": "Laundromat on the ground floor. Ask about the broker fee.",
       "photo": "photos/55-second-ave-6.jpg",
-      "added": "22 Nov 2026"
-    },
-    {
-      "id": "192-bleecker-st-6",
-      "name": "192 Bleecker Street #6",
-      "headline": "Village 2BR / 1BA, one flight up, at $4,599",
-      "rent": 4599,
-      "address": "192 Bleecker St #6, New York, NY 10012",
-      "neighborhood": "Greenwich Village",
-      "beds": 2,
-      "baths": 1,
-      "sqft": 550,
-      "available": "Inquire (listed 5 Nov, updated 14 Nov 2026)",
-      "source": "Realtor.com / FIND Real Estate LLC",
-      "ref": "912674",
-      "url": "https://www.realtor.com/rentals/details/192-Bleecker-St-Apt-6_New-York_NY_10012_M39537-67753",
-      "why": "Cheapest Village 2BR found, steps from Washington Square Park and NYU, each room has a large closet.",
-      "note": "Only 550 sqft, so bedrooms are small. No pets.",
-      "photo": "photos/192-bleecker-st-6.jpg",
       "added": "22 Nov 2026"
     },
     {
