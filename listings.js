@@ -1,8 +1,8 @@
 window.TITO_DATA = {
   "title": "Tito Goes to NY",
   "tagline": "Downtown, 2 or 3 roommates, max $2,500 each",
-  "updated": "2026-12-09T08:05:00-05:00",
-  "updatedLabel": "9 Dec 2026, 8:05 AM ET",
+  "updated": "2026-12-11T08:15:57-05:00",
+  "updatedLabel": "11 Dec 2026, 8:15 AM ET",
   "perPerson": 2500,
   "empty": "Nothing in this filter.",
   "listings": [
@@ -556,6 +556,44 @@ window.TITO_DATA = {
       "note": "Relisted: dropped 8 Dec when RentHop marked it leased/expired; live again today on the same RentHop post 77478157 (posted 2 hours before the check). Today's copy no longer mentions the in-unit washer/dryer from the earlier post. Photos are virtually staged. Street number hidden.",
       "photo": "photos/2nd-ave-e-13th-st-3br.jpg",
       "added": "9 Dec 2026"
+    },
+    {
+      "id": "160-waverly-pl-19",
+      "name": "160 Waverly Place #19",
+      "headline": "3BR in the West Village at $7,450",
+      "rent": 7450,
+      "address": "160 Waverly Pl #19, New York, NY 10014",
+      "neighborhood": "West Village",
+      "beds": 3,
+      "baths": null,
+      "sqft": null,
+      "available": "Jan 1 (posted 8 Dec 2026)",
+      "source": "Realtor.com / REAL NEW YORK Chelsea (Claire Kane)",
+      "ref": "M97675-42152",
+      "url": "https://www.realtor.com/rentals/details/160-Waverly-Pl-Apt-19_New-York_NY_10014_M97675-42152",
+      "photo": "photos/160-waverly-pl-19.jpg",
+      "why": "$2,483 each for a true 3BR at Waverly Place in the heart of the West Village. Hardwood floors, dishwasher, gas range, listed this week by REAL New York.",
+      "note": "Close to the $2,500 per person cap. Bath count and square footage not stated. Photos look virtually staged. Confirm three real bedrooms and fees on a tour.",
+      "added": "11 Dec 2026"
+    },
+    {
+      "id": "440-e-6th-st-601",
+      "name": "440 E 6th Street #601",
+      "headline": "3BR / 1BA East Village, available now, at $6,900",
+      "rent": 6900,
+      "address": "440 E 6th St #601, New York, NY 10009",
+      "neighborhood": "East Village",
+      "beds": 3,
+      "baths": 1,
+      "sqft": null,
+      "available": "Immediately (updated 10 Dec 2026)",
+      "source": "Realtor.com / ShowMojo feed (Bond New York photos, landlord managed)",
+      "ref": "M94805-79421",
+      "url": "https://www.realtor.com/rentals/details/440-E-6th-St-601_New-York_NY_10009_M94805-79421",
+      "photo": "photos/440-e-6th-st-601.jpg",
+      "why": "$2,300 each. Prewar elevator building on E 6th between 1st Ave and Ave A, herringbone parquet, French doors, three bedrooms, soaking tub.",
+      "note": "One bath for three people. Landlord-managed feed with no named agent, so confirm fee and the unit's three bedrooms before applying.",
+      "added": "11 Dec 2026"
     }
   ]
 };
