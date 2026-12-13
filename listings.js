@@ -1,8 +1,8 @@
 window.TITO_DATA = {
   "title": "Tito Goes to NY",
   "tagline": "Downtown, 2 or 3 roommates, max $2,500 each",
-  "updated": "2026-12-11T08:15:57-05:00",
-  "updatedLabel": "11 Dec 2026, 8:15 AM ET",
+  "updated": "2026-12-13T08:10:00-05:00",
+  "updatedLabel": "13 Dec 2026, 8:10 AM ET",
   "perPerson": 2500,
   "empty": "Nothing in this filter.",
   "listings": [
@@ -252,25 +252,6 @@ window.TITO_DATA = {
       "why": "$2,333 each. Sun-splashed prewar 3-bedroom with high ceilings, hardwood floors, windowed galley kitchen, subway-tile bath, king and queen size bedrooms, near Tompkins Square Park.",
       "note": "Photo is the building exterior. Copy says elevator building but the facade shows fire escapes, so confirm. Copy names only a king and a queen bedroom, so tour the third room and check for laundry.",
       "added": "13 Nov 2026"
-    },
-    {
-      "id": "630-e-9th-st-bw",
-      "name": "630 East 9th Street #BW",
-      "headline": "Split-bedroom 2BR / 1BA at $3,400, both rooms windowed",
-      "rent": 3400,
-      "address": "630 E 9th St #BW, New York, NY 10009",
-      "neighborhood": "East Village",
-      "beds": 2,
-      "baths": 1,
-      "sqft": null,
-      "available": "Available (live on building page 15 Nov 2026)",
-      "source": "Zumper / Frank Benbelaid",
-      "ref": "address page unit BW · listed 17 Jun 2026 · 73 days on market · dateModified 29 Aug 2026",
-      "url": "https://www.zumper.com/address/630-e-9th-st-new-york-ny-10009-usa",
-      "photo": "photos/630-e-9th-st-bw.jpg",
-      "why": "$1,700 each. Live Available unit on the building page. Copy names split bedrooms, each windowed, full kitchen with dishwasher / breakfast bar, hardwood, subway-tile bath. Pets OK. Laundry in building. Near Tompkins Square Park.",
-      "note": "BW is likely a basement/garden unit, tour the light. Same 73-day Frank Benbelaid feed as 412 E 9th. Cheap enough to be stale. Fees: first month + security + credit check. Walk-up. Relisted: dropped 14 Nov when page showed gone, shown Available again 15 Nov. Confirm with agent.",
-      "added": "15 Nov 2026"
     },
     {
       "id": "412-e-9th-st-9",
