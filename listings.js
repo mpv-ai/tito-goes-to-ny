@@ -1,8 +1,8 @@
 window.TITO_DATA = {
   "title": "Tito Goes to NY",
   "tagline": "Downtown, 2 or 3 roommates, max $2,500 each",
-  "updated": "2026-12-13T08:10:00-05:00",
-  "updatedLabel": "13 Dec 2026, 8:10 AM ET",
+  "updated": "2026-12-16T08:10:00-05:00",
+  "updatedLabel": "16 Dec 2026, 8:10 AM ET",
   "perPerson": 2500,
   "empty": "Nothing in this filter.",
   "listings": [
@@ -368,25 +368,6 @@ window.TITO_DATA = {
       "added": "22 Nov 2026"
     },
     {
-      "id": "619-e-5th-st-5",
-      "name": "619 E 5th Street #5",
-      "headline": "Duplex 2BR / 1.5BA with outdoor space at $4,995",
-      "rent": 4995,
-      "address": "619 E 5th St #5, New York, NY 10009",
-      "neighborhood": "East Village",
-      "beds": 2,
-      "baths": 1.5,
-      "sqft": null,
-      "available": "Listed 14 Nov 2026",
-      "source": "Realtor.com / REAL New York (Elana Delafraz)",
-      "ref": "487221941",
-      "url": "https://www.realtor.com/rentals/details/619-E-5th-St-Apt-5_New-York_NY_10009_M94182-83129",
-      "why": "Duplex with a big living space, outdoor space, an extra half bath and queen-size bedrooms. Photos are of the exact unit.",
-      "note": "At the $2,498 per person cap. Laundry in building, on-site super.",
-      "photo": "photos/619-e-5th-st-5.jpg",
-      "added": "22 Nov 2026"
-    },
-    {
       "id": "417-e-9th-st-2",
       "name": "417 E 9th Street #2",
       "headline": "True 2BR / 1BA near Tompkins Square at $4,200",
@@ -501,25 +482,6 @@ window.TITO_DATA = {
       "added": "8 Dec 2026"
     },
     {
-      "id": "avenue-a-e-12th-st-2br",
-      "name": "Avenue A & E 12th Street 2BR",
-      "headline": "Newly renovated 2BR / 1BA, queen-size bedrooms, no fee, at $4,800",
-      "rent": 4800,
-      "address": "Avenue A & E 12th St (between Ave A and Ave B), New York, NY 10009",
-      "neighborhood": "East Village",
-      "beds": 2,
-      "baths": 1,
-      "sqft": null,
-      "available": "Jan 1 move-in (posted 9 Dec 2026)",
-      "source": "RentHop / Alta Real Estate (Lisa Louis)",
-      "ref": "76786412",
-      "url": "https://www.renthop.com/listings/avenue-a-east-12th-street/na/76786412",
-      "why": "$2,400 each. Freshly renovated 2BR in a classic East Village brownstone on a tree-lined block between Avenue A and Avenue B. Both bedrooms fit queen beds and have closets plus overhead storage, strip hardwood floors, open kitchen with stainless appliances. No fee.",
-      "note": "New on RentHop this morning. Street number not shown. Separate unit from the Avenue A & E 12th Street 3BR on the board. Photos look staged. Pets case-by-case.",
-      "photo": "photos/avenue-a-e-12th-st-2br.jpg",
-      "added": "9 Dec 2026"
-    },
-    {
       "id": "2nd-ave-e-13th-st-3br",
       "name": "2nd Avenue & E 13th Street 3BR",
       "headline": "3BR / 1.5BA with exposed-brick bedrooms at $7,000, no fee",
@@ -575,6 +537,25 @@ window.TITO_DATA = {
       "why": "$2,300 each. Prewar elevator building on E 6th between 1st Ave and Ave A, herringbone parquet, French doors, three bedrooms, soaking tub.",
       "note": "One bath for three people. Landlord-managed feed with no named agent, so confirm fee and the unit's three bedrooms before applying.",
       "added": "11 Dec 2026"
+    },
+    {
+      "id": "avenue-a-e-14th-st-2br",
+      "name": "Avenue A & E 14th Street 2BR",
+      "headline": "2BR / 1BA brownstone, laundry in unit, no fee, at $4,500",
+      "rent": 4500,
+      "address": "Avenue A & E 14th St, New York, NY 10009",
+      "neighborhood": "East Village",
+      "beds": 2,
+      "baths": 1,
+      "sqft": null,
+      "available": "Jan 15 move-in (posted 15 Dec 2026)",
+      "source": "RentHop / Alta Real Estate (Lisa Louis)",
+      "ref": "76786412",
+      "url": "https://www.renthop.com/listings/avenue-a-east-14th-street/na/76786412",
+      "photo": "photos/avenue-a-e-14th-st-2br.jpg",
+      "why": "$2,250 each. 2BR in a well-maintained East Village brownstone moments from Union Square, with polished strip hardwood floors and an open kitchen. Both bedrooms fit queen beds and have closets plus overhead storage. Laundry in unit, cats and dogs allowed, no fee.",
+      "note": "Street number not shown. Same RentHop listing ID that previously showed the Avenue A & E 12th Street 2BR; that unit is gone and the page now shows this different apartment. Confirm two real bedrooms on a tour.",
+      "added": "16 Dec 2026"
     }
   ]
 };
