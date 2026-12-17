@@ -151,8 +151,14 @@ async def search(out):
         ctx = await br.new_context(user_agent=UA); pg = await ctx.new_page(); seen = {}
         for page in range(1, 30):
             await pg.goto(f'https://www.corcoran.com/search/for-rent/location/{slugs}/regionId/1' + (f'?page={page}' if page > 1 else ''), wait_until='domcontentloaded', timeout=45000)
-            await pg.wait_for_timeout(5000)
+            await pg.wait_for_timeout(6000)
+            # 17 Dec 2026: later pages render lazily; without scrolling only page 1 (48 cards) was captured
+            for _ in range(6): await pg.mouse.wheel(0, 3000); await pg.wait_for_timeout(500)
             cards = await pg.eval_on_selector_all('a[href*="/listing/for-rent/"]', 'els=>els.map(e=>{let c=e.closest("li")||e.closest("article")||e.parentElement.parentElement;return [e.href,c?c.innerText:""]})')
+            if not cards and page > 1:  # retry once if the page had not rendered yet
+                await pg.wait_for_timeout(5000)
+                for _ in range(6): await pg.mouse.wheel(0, 3000); await pg.wait_for_timeout(500)
+                cards = await pg.eval_on_selector_all('a[href*="/listing/for-rent/"]', 'els=>els.map(e=>{let c=e.closest("li")||e.closest("article")||e.parentElement.parentElement;return [e.href,c?c.innerText:""]})')
             n0 = len(seen)
             for hr, tx in cards:
                 if len(tx) > len(seen.get(hr, '')): seen[hr] = tx
@@ -215,7 +221,9 @@ async def recheck(out):
                         if mm: r['live'] = True; r['rent'] = mm.group(2)  # keep header-rent live flag when the unit row is not listed (e.g. generic-copy units)
                 elif 'renthop.com' in u:
                     pr = re.search(r'\n\$([\d,]+)\s*\n', t); r['rent'] = pr and pr.group(1)
-                    r['live'] = bool(pr) and not re.search(r'no longer available|listing (is )?(inactive|off)', t, re.I)
+                    # 17 Dec 2026: RentHop marks dead posts "LEASED / EXPIRED" in the header; the script used to report those as live
+                    head = t[:t.find('SIMILAR NEARBY')] if 'SIMILAR NEARBY' in t else t[:3000]
+                    r['live'] = bool(pr) and not re.search(r'no longer available|listing (is )?(inactive|off)|LEASED\s*/\s*EXPIRED', head, re.I)
                 elif 'realtor.com' in u:
                     d = realtor_detail(h) or {}; r['rent'] = d.get('price'); r['live'] = d.get('status') == 'for_rent'
                 elif 'corcoran.com' in u:
