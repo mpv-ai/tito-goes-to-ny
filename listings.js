@@ -1,8 +1,8 @@
 window.TITO_DATA = {
   "title": "Tito Goes to NY",
   "tagline": "Downtown, 2 or 3 roommates, max $2,500 each",
-  "updated": "2026-12-17T08:20:00-05:00",
-  "updatedLabel": "17 Dec 2026, 8:20 AM ET",
+  "updated": "2026-12-18T08:10:25-05:00",
+  "updatedLabel": "18 Dec 2026, 8:10 AM ET",
   "perPerson": 2500,
   "empty": "Nothing in this filter.",
   "listings": [
@@ -539,23 +539,23 @@ window.TITO_DATA = {
       "added": "17 Dec 2026"
     },
     {
-      "id": "2nd-ave-e-14th-st-2br",
-      "name": "2nd Avenue & E 14th Street #30 2BR",
-      "headline": "Top-floor 2BR / 1BA, no fee, heat and hot water included, at $4,700",
-      "rent": 4700,
-      "address": "2nd Ave & E 14th St #30, New York, NY 10003",
-      "neighborhood": "East Village",
+      "id": "195-spring-st-12",
+      "name": "195 Spring Street #12",
+      "headline": "SoHo 2BR / 1BA with exposed brick and windows in every room at $4,595",
+      "rent": 4595,
+      "address": "195 Spring St #12, New York, NY 10012",
+      "neighborhood": "SoHo",
       "beds": 2,
       "baths": 1,
       "sqft": null,
-      "available": "Immediately (posted 14 Dec 2026)",
-      "source": "RentHop / Manhattan Realty Group NYC (Paul Mileman)",
-      "ref": "77524828",
-      "url": "https://www.renthop.com/listings/2nd-ave-e-14th-st/30/77524828",
-      "photo": "photos/2nd-ave-e-14th-st-2br.jpg",
-      "why": "$2,350 each. Bright 2BR with hardwood floors, near the L at 1st Ave and Union Square. No fee; heat and hot water included. Floor plan shows two separate bedrooms.",
-      "note": "Listed as '2nd ave/E 14th st', unit 30. Sixth-floor walk-up; no dishwasher and no laundry in the unit or building. Earlier board notes tied this post to 328 E 14th #30, but its photos show a different apartment, so it is listed separately. Confirm the exact building and both bedrooms on a tour.",
-      "added": "17 Dec 2026"
+      "available": "Feb 1, 2027 (posted 17 Dec 2026)",
+      "source": "RentHop / Howard Hanna NYC (Barbara K Quintero)",
+      "ref": "77616567",
+      "url": "https://www.renthop.com/listings/195-spring-street/12/77616567",
+      "photo": "photos/195-spring-st-12.jpg",
+      "why": "$2,298 each. Bright 2BR on Spring Street in SoHo, hardwood floors throughout, windows in every room, exposed brick wall in the open-concept living room, open kitchen. Heat and hot water included. Laundry in building. Steps from the A/C/E at Spring St.",
+      "note": "Non-elevator walk-up. Exclusive listing with Howard Hanna NYC; also on Compass and Elliman (MLS RLS20130381). Open house Sat 19 Dec, 1-2:30 PM, by appointment. Photos are virtually staged. Confirm both bedrooms are real bedrooms on a tour.",
+      "added": "18 Dec 2026"
     }
   ]
 };
