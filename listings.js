@@ -1,8 +1,8 @@
 window.TITO_DATA = {
   "title": "Tito Goes to NY",
   "tagline": "Downtown, 2 or 3 roommates, max $2,500 each",
-  "updated": "2026-12-18T08:10:25-05:00",
-  "updatedLabel": "18 Dec 2026, 8:10 AM ET",
+  "updated": "2026-12-19T08:08:04-05:00",
+  "updatedLabel": "19 Dec 2026, 8:08 AM ET",
   "perPerson": 2500,
   "empty": "Nothing in this filter.",
   "listings": [
@@ -330,25 +330,6 @@ window.TITO_DATA = {
       "added": "22 Nov 2026"
     },
     {
-      "id": "417-e-9th-st-2",
-      "name": "417 E 9th Street #2",
-      "headline": "True 2BR / 1BA near Tompkins Square at $4,200",
-      "rent": 4200,
-      "address": "417 E 9th St #2, New York, NY 10009",
-      "neighborhood": "East Village",
-      "beds": 2,
-      "baths": 1,
-      "sqft": null,
-      "available": "Listed 19 Nov 2026",
-      "source": "Realtor.com / RealtyMX broker feed (also on Zumper)",
-      "ref": "65817089",
-      "url": "https://www.realtor.com/rentals/details/417-E-9th-St-Apt-2_New-York_NY_10009_M45923-85802",
-      "why": "$2,100 each for two separate bedrooms without giving up the living room, pet friendly, near Tompkins Square Park.",
-      "note": "Same building as the old #4. Agent not named on the feed; ask about fee. Photos look virtually staged.",
-      "photo": "photos/417-e-9th-st-2.jpg",
-      "added": "22 Nov 2026"
-    },
-    {
       "id": "441-e-12th-st-1f",
       "name": "441 E 12th Street #1F",
       "headline": "No-fee 3BR / 1BA, one flight up, at $6,500",
@@ -484,8 +465,8 @@ window.TITO_DATA = {
     {
       "id": "avenue-a-e-14th-st-2br",
       "name": "Avenue A & E 14th Street 2BR",
-      "headline": "2BR / 1BA brownstone, laundry in unit, no fee, at $4,500",
-      "rent": 4500,
+      "headline": "2BR / 1BA brownstone, laundry in unit, no fee, at $4,600",
+      "rent": 4600,
       "address": "Avenue A & E 14th St, New York, NY 10009",
       "neighborhood": "East Village",
       "beds": 2,
@@ -496,28 +477,9 @@ window.TITO_DATA = {
       "ref": "76786412",
       "url": "https://www.renthop.com/listings/avenue-a-east-14th-street/na/76786412",
       "photo": "photos/avenue-a-e-14th-st-2br.jpg",
-      "why": "$2,250 each. 2BR in a well-maintained East Village brownstone moments from Union Square, with polished strip hardwood floors and an open kitchen. Both bedrooms fit queen beds and have closets plus overhead storage. Laundry in unit, cats and dogs allowed, no fee.",
+      "why": "$2,300 each. 2BR in a well-maintained East Village brownstone moments from Union Square, with polished strip hardwood floors and an open kitchen. Both bedrooms fit queen beds and have closets plus overhead storage. Laundry in unit, cats and dogs allowed, no fee.",
       "note": "Street number not shown. Same RentHop listing ID that previously showed the Avenue A & E 12th Street 2BR; that unit is gone and the page now shows this different apartment. Confirm two real bedrooms on a tour.",
       "added": "16 Dec 2026"
-    },
-    {
-      "id": "41-carmine-st-12",
-      "name": "41 Carmine Street #12",
-      "headline": "West Village 2BR / 1BA with exposed brick and high ceilings at $4,800",
-      "rent": 4800,
-      "address": "41 Carmine St #12, New York, NY 10014",
-      "neighborhood": "West Village",
-      "beds": 2,
-      "baths": 1,
-      "sqft": null,
-      "available": "Jan 14, 2027 (new 14 Dec 2026)",
-      "source": "Corcoran (Elana Avram)",
-      "ref": "24114561",
-      "url": "https://www.corcoran.com/listing/for-rent/41-carmine-street-12-manhattan-ny-10014/24114561/regionId/1",
-      "photo": "photos/41-carmine-st-12.jpg",
-      "why": "$2,400 each. Two-bedroom in the heart of the West Village near Bleecker and Bedford, southern exposure, high ceilings, exposed brick, excellent storage. Also listed on Realtor.com.",
-      "note": "Photos are virtually staged. No pets; no laundry in the building (wash and fold across the street). Agent asks for email inquiries only, no texts. Broker listing, so ask about any fee.",
-      "added": "17 Dec 2026"
     },
     {
       "id": "e-12th-st-ave-a-2br",
@@ -556,6 +518,25 @@ window.TITO_DATA = {
       "why": "$2,298 each. Bright 2BR on Spring Street in SoHo, hardwood floors throughout, windows in every room, exposed brick wall in the open-concept living room, open kitchen. Heat and hot water included. Laundry in building. Steps from the A/C/E at Spring St.",
       "note": "Non-elevator walk-up. Exclusive listing with Howard Hanna NYC; also on Compass and Elliman (MLS RLS20130381). Open house Sat 19 Dec, 1-2:30 PM, by appointment. Photos are virtually staged. Confirm both bedrooms are real bedrooms on a tour.",
       "added": "18 Dec 2026"
+    },
+    {
+      "id": "e-14th-st-ave-a-4-2br",
+      "name": "E 14th Street & Avenue A #4",
+      "headline": "East Village 2BR / 1BA with terrace access, no fee, at $4,600",
+      "rent": 4600,
+      "address": "E 14th St & Avenue A #4, New York, NY 10009",
+      "neighborhood": "East Village",
+      "beds": 2,
+      "baths": 1,
+      "sqft": null,
+      "available": "Jan 15, 2027 (posted 18 Dec 2026)",
+      "source": "RentHop / eXp Realty (Sean Mckenzie)",
+      "ref": "77626068",
+      "url": "https://www.renthop.com/listings/e-14th-st-and-avenue-a-east-village/4/77626068",
+      "photo": "photos/e-14th-st-ave-a-4-2br.jpg",
+      "why": "$2,300 each. 2BR / 1BA near East 14th Street and Avenue A in the East Village, with terrace access and no fee. Two separate bedrooms show in the photos, one with exposed brick.",
+      "note": "Street number not shown. Different apartment from the Avenue A & E 14th Street 2BR already on the board (Alta) and from 520 E 14th St #4: the photos do not match. Same agent as the E 12th St & Avenue A 2BR, but a different unit. Description is only one line. Confirm two real bedrooms and the terrace on a tour.",
+      "added": "19 Dec 2026"
     }
   ]
 };

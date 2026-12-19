@@ -227,7 +227,7 @@ async def recheck(out):
                 elif 'realtor.com' in u:
                     d = realtor_detail(h) or {}; r['rent'] = d.get('price'); r['live'] = d.get('status') == 'for_rent'
                 elif 'corcoran.com' in u:
-                    pr = re.search(r'\$([\d,]+) USD', t); r['rent'] = pr and pr.group(1); r['live'] = bool(pr) and 'LEASE SIGNED' not in t[:3000]
+                    pr = re.search(r'\$([\d,]+) USD', t); r['rent'] = pr and pr.group(1); r['live'] = bool(pr) and 'LEASE SIGNED' not in t[:3000] and not re.search(r'\bRENTED\b', t[:3000])  # 19 Dec 2026: Corcoran marks rented units RENTED, which the old check missed
                 else:
                     r['live'] = st == 200
                 res.append(r)
