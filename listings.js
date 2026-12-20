@@ -1,8 +1,8 @@
 window.TITO_DATA = {
   "title": "Tito Goes to NY",
   "tagline": "Downtown, 2 or 3 roommates, max $2,500 each",
-  "updated": "2026-12-19T08:08:04-05:00",
-  "updatedLabel": "19 Dec 2026, 8:08 AM ET",
+  "updated": "2026-12-20T08:34:09-05:00",
+  "updatedLabel": "20 Dec 2026, 8:34 AM ET",
   "perPerson": 2500,
   "empty": "Nothing in this filter.",
   "listings": [
@@ -313,8 +313,8 @@ window.TITO_DATA = {
     {
       "id": "first-ave-6a-3br",
       "name": "First Avenue #6-A 3BR",
-      "headline": "Gut-renovated 3BR / 1BA, doorman and gym, at $7,195",
-      "rent": 7195,
+      "headline": "Gut-renovated 3BR / 1BA, doorman and gym, at $7,200",
+      "rent": 7200,
       "address": "1st Ave #6-A (near E 14th St), New York, NY 10009",
       "neighborhood": "East Village",
       "beds": 3,
@@ -325,7 +325,7 @@ window.TITO_DATA = {
       "ref": "77185367",
       "url": "https://www.renthop.com/listings/first-ave/6-a/77185367",
       "why": "Queen-to-king bedrooms, five closets, virtual doorman, security and a fitness center, steps from the L. No fee.",
-      "note": "Listing says price may change with availability; confirm gross rent and exact address.",
+      "note": "Listing says price may change with availability; confirm gross rent and exact address. RentHop reposted it on 20 Dec 2026 at $7,200, up from $7,195.",
       "photo": "photos/first-ave-6a-3br.jpg",
       "added": "22 Nov 2026"
     },
@@ -539,4 +539,4 @@ window.TITO_DATA = {
       "added": "19 Dec 2026"
     }
   ]
-};
+}
