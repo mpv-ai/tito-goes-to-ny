@@ -1,8 +1,8 @@
 {
   "title": "Tito Goes to NY",
   "tagline": "Downtown, 2 or 3 roommates, max $2,500 each",
-  "updated": "2026-12-20T08:34:09-05:00",
-  "updatedLabel": "20 Dec 2026, 8:34 AM ET",
+  "updated": "2026-12-21T08:06:40-05:00",
+  "updatedLabel": "21 Dec 2026, 8:06 AM ET",
   "perPerson": 2500,
   "empty": "Nothing in this filter.",
   "listings": [
@@ -273,25 +273,6 @@
       "added": "15 Nov 2026"
     },
     {
-      "id": "275-e-3rd-st-4w",
-      "name": "275 E 3rd Street #4W",
-      "headline": "True 3BR / 2BA, 1,000 sqft, no fee, at $6,750",
-      "rent": 6750,
-      "address": "275 E 3rd St #4W, New York, NY 10009",
-      "neighborhood": "East Village",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1000,
-      "available": "Move-in 8 Dec (posted 22 Nov 2026)",
-      "source": "RentHop / City Connections Realty (Ana Djukovic)",
-      "ref": "77177880",
-      "url": "https://www.renthop.com/listings/275-east-3rd-street/4w/77177880",
-      "why": "Two full baths and three queen-size bedrooms for $2,250 each, no broker fee, only two flights up in a prewar Alphabet City building.",
-      "note": "Laundromat nearby, not in building. Also posted as 273 E 3rd #4W by the same agency.",
-      "photo": "photos/275-e-3rd-st-4w.jpg",
-      "added": "22 Nov 2026"
-    },
-    {
       "id": "410-e-13th-st-5a",
       "name": "410 E 13th Street #5A",
       "headline": "Renovated 3BR / 1BA with washer/dryer, no fee, at $7,495",
@@ -313,8 +294,8 @@
     {
       "id": "first-ave-6a-3br",
       "name": "First Avenue #6-A 3BR",
-      "headline": "Gut-renovated 3BR / 1BA, doorman and gym, at $7,200",
-      "rent": 7200,
+      "headline": "Gut-renovated 3BR / 1BA, doorman and gym, at $7,400",
+      "rent": 7400,
       "address": "1st Ave #6-A (near E 14th St), New York, NY 10009",
       "neighborhood": "East Village",
       "beds": 3,
@@ -325,7 +306,7 @@
       "ref": "77185367",
       "url": "https://www.renthop.com/listings/first-ave/6-a/77185367",
       "why": "Queen-to-king bedrooms, five closets, virtual doorman, security and a fitness center, steps from the L. No fee.",
-      "note": "Listing says price may change with availability; confirm gross rent and exact address. RentHop reposted it on 20 Dec 2026 at $7,200, up from $7,195.",
+      "note": "Listing says price may change with availability; confirm gross rent and exact address. RentHop reposted it on 20 Dec 2026 at $7,200, up from $7,195. RentHop showed $7,400 on 21 Dec 2026, up from $7,200.",
       "photo": "photos/first-ave-6a-3br.jpg",
       "added": "22 Nov 2026"
     },
@@ -347,25 +328,6 @@
       "note": "Earlier RentHop posts 77536584 (the previous board link) and 69419722 are marked leased/expired. Live again on RentHop 77600361 by Gerry Belizaire, Metropolitan Property Group, at the same $6,500, posted 15 Dec 2026; also reposted as 77579362. Same unit 441 East 12th Street #1F, three queen bedrooms.",
       "photo": "photos/441-e-12th-st-1f.jpg",
       "added": "23 Nov 2026"
-    },
-    {
-      "id": "281-e-7th-st-3c",
-      "name": "281 East 7th Street #3C",
-      "headline": "True 2BR / 1BA, Alphabet City walk-up, at $4,695",
-      "rent": 4695,
-      "address": "281 E 7th St #3C, New York, NY 10009",
-      "neighborhood": "East Village",
-      "beds": 2,
-      "baths": 1,
-      "sqft": null,
-      "available": "Jan 5-15, 2027",
-      "source": "City Connections Realty (Ana Djukovic) via RentHop",
-      "ref": "77536785",
-      "url": "https://www.renthop.com/listings/281-e-7th-street-apt-3c/3c/77536785",
-      "photo": "photos/281-e-7th-st-3c.jpg",
-      "why": "$2,348 each. Listing says a true two bedroom, both bedrooms fit a full or queen bed with full closets, eat-in kitchen, dishwasher, no fee, 12 month lease, pets allowed.",
-      "note": "Live on RentHop, posted 5 Dec 2026. City Connections also lists it as 283 E 7th #3C (same price), so confirm the exact building on a tour. Photo is a small RentHop thumbnail.",
-      "added": "6 Dec 2026"
     },
     {
       "id": "401-e-13th-st-5w",
@@ -537,6 +499,25 @@
       "why": "$2,300 each. 2BR / 1BA near East 14th Street and Avenue A in the East Village, with terrace access and no fee. Two separate bedrooms show in the photos, one with exposed brick.",
       "note": "Street number not shown. Different apartment from the Avenue A & E 14th Street 2BR already on the board (Alta) and from 520 E 14th St #4: the photos do not match. Same agent as the E 12th St & Avenue A 2BR, but a different unit. Description is only one line. Confirm two real bedrooms and the terrace on a tour.",
       "added": "19 Dec 2026"
+    },
+    {
+      "id": "338-9th-ave-2",
+      "name": "338 9th Avenue #2",
+      "headline": "Chelsea 2BR / 1BA prewar walk-up at $4,400",
+      "rent": 4400,
+      "address": "338 9th Ave #2, New York, NY 10001",
+      "neighborhood": "Chelsea",
+      "beds": 2,
+      "baths": 1,
+      "sqft": null,
+      "available": "Feb 1, 2027 (posted 20 Dec 2026)",
+      "source": "RentHop / Weichert Properties (Zak Abdullah)",
+      "ref": "77602253",
+      "url": "https://www.renthop.com/listings/338-9th-avenue/2/77602253",
+      "photo": "photos/338-9th-ave-2.jpg",
+      "why": "$2,200 each. Renovated 2BR / 1BA in a 1920 prewar walk-up on 9th Avenue in north Chelsea, hardwood floors, updated kitchen, window AC. About a 5 minute walk to the A/C/E at 34th St-Penn Station.",
+      "note": "Exclusive listing with Weichert Properties (MLS RLS20129949), also on Compass. No pets allowed. The listing does not say whether there is a broker fee, so ask. One bedroom is shown in the photos; the second room has a window and closet. Confirm both bedrooms are real bedrooms on a tour.",
+      "added": "21 Dec 2026"
     }
   ]
 }
