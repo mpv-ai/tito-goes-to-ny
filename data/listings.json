@@ -1,8 +1,8 @@
 {
   "title": "Tito Goes to NY",
   "tagline": "Downtown, 2 or 3 roommates, max $2,500 each",
-  "updated": "2026-12-22T08:02:18-05:00",
-  "updatedLabel": "22 Dec 2026, 8:02 AM ET",
+  "updated": "2026-12-26T08:06:10-05:00",
+  "updatedLabel": "26 Dec 2026, 8:06 AM ET",
   "perPerson": 2500,
   "empty": "Nothing in this filter.",
   "listings": [
@@ -83,25 +83,6 @@
       "added": "23 Aug 2026"
     },
     {
-      "id": "630-e-9th-st-20",
-      "name": "630 East 9th Street #20",
-      "headline": "True 2BR / 1BA at $4,650 - two windows in each bedroom",
-      "rent": 4650,
-      "address": "630 E 9th St #20, New York, NY 10009",
-      "neighborhood": "East Village",
-      "beds": 2,
-      "baths": 1,
-      "sqft": null,
-      "available": "Listed 1 Jul 2026 - still marked Available",
-      "source": "Zumper / Frank Benbelaid",
-      "ref": "address page unit 20 · listed 17 Jun 2026 · 73 days on market · dateModified 29 Aug 2026",
-      "url": "https://www.zumper.com/address/630-e-9th-st-new-york-ny-10009-usa",
-      "photo": "photos/630-e-9th-st-20.jpg",
-      "why": "$2,325 each. Live Available on the same building page as #BW. Copy names each bedroom with two windows and closet space, exposed brick in the living room and one bedroom, east-facing garden/city views. Pets welcome.",
-      "note": "Stale-date risk: copy still says available July 1; 73 days on market. Same walk-up / one bath / Frank Benbelaid pattern as 412 E 9th. Call before touring. Photo is a building-gallery image, not confirmed unit-specific.",
-      "added": "29 Aug 2026"
-    },
-    {
       "id": "e-14th-st-9a",
       "name": "E 14th Street #9A",
       "headline": "Renovated 2BR / 1BA, 4-room layout",
@@ -159,25 +140,6 @@
       "added": "23 Aug 2026"
     },
     {
-      "id": "412-e-9th-st-8",
-      "name": "412 East 9th Street #8",
-      "headline": "True 3BR / 1BA at $5,800 - queen rooms with windows (back Available)",
-      "rent": 5800,
-      "address": "412 E 9th St #8, New York, NY 10009",
-      "neighborhood": "East Village",
-      "beds": 3,
-      "baths": 1,
-      "sqft": null,
-      "available": "Listed 17 Jun 2026 - Available as of 1 Jul 2026; building page still Available",
-      "source": "Zumper / Frank Benbelaid (Brown Harris Stevens)",
-      "ref": "listing_id 64628549 · address page unit 8 · listed 17 Jun 2026 · 76 DOM · listing_status 1 · modified 1 Sep 2026 ~8:23 PM ET",
-      "url": "https://www.zumper.com/address/412-e-9th-st-new-york-ny-10009-usa",
-      "photo": "photos/412-e-9th-st-8.jpg",
-      "why": "$1,933 each. Copy names a true 3BR: all bedrooms fit queen-size beds, have closets, and all have windows. Pets welcome. Exposed brick, new kitchen, subway-tiled bath. South/East light overlooking gardens.",
-      "note": "Re-add: dropped 31 Aug when gone from Available; live again today (3 units Available at building; EV 3BR lowest-price still shows #8 $5,800). Stale-date risk: avail dated 1 Jul 2026, 76 DOM. Call before touring. Walk-up, one bath.",
-      "added": "2 Sep 2026"
-    },
-    {
       "id": "lafayette-st-1f",
       "name": "Lafayette Street #1F",
       "headline": "True 3BR / 2BA at $6,750 - best 3-roommate split",
@@ -214,25 +176,6 @@
       "why": "$2,317 each. Dedicated listings page opened this morning with named true 3BR copy: 3 Queen Size Bedrooms, 2 Full Baths, Big Living Room, in-unit W/D, stainless appliances, high ceilings, marble baths. Two baths is rare at this budget. Photo shows open living/kitchen + stacked W/D + multiple bedroom doors.",
       "note": "Reappeared: prior mornings (29 Aug–4 Sep) address/building page was Notify me / rent \"-\". Today dedicated /listings/ page is live at $6,950; building address page still has empty units and provider URL resolves to Living NY homepage (not the unit). Stale-date / syndication risk - call before touring.",
       "added": "6 Sep 2026"
-    },
-    {
-      "id": "412-e-9th-st-9",
-      "name": "412 East 9th Street #9",
-      "headline": "3BR / 1BA at $6,995, same building as #8",
-      "rent": 6995,
-      "address": "412 E 9th St #9, New York, NY 10009",
-      "neighborhood": "East Village",
-      "beds": 3,
-      "baths": 1,
-      "sqft": null,
-      "available": "Available (live on building page 15 Nov 2026)",
-      "source": "Zumper / Frank Benbelaid",
-      "ref": "address page unit 9 · listed 4 Jul 2026 · 55 days on market · building updated 6 hours ago",
-      "url": "https://www.zumper.com/address/412-e-9th-st-new-york-ny-10009-usa",
-      "photo": "photos/412-e-9th-st-9.jpg",
-      "why": "$2,332 each. Still Available on the live building page. High ceilings, exposed brick, six windows, separate kitchen with dishwasher. Pets allowed.",
-      "note": "Weaker bedroom copy than #8. Stale-date risk: avail dated 1 Aug 2026, 55 DOM. Call before touring. Walk-up, one bath. Relisted: dropped 14 Nov when page showed gone, shown Available again 15 Nov. Confirm with agent.",
-      "added": "15 Nov 2026"
     },
     {
       "id": "e-13th-st-2a",
@@ -290,25 +233,6 @@
       "note": "Listing says price may change with availability; confirm gross rent and exact address. RentHop reposted it on 20 Dec 2026 at $7,200, up from $7,195. RentHop showed $7,400 on 21 Dec 2026, up from $7,200. RentHop showed $7,200 on 22 Dec 2026, down from $7,400.",
       "photo": "photos/first-ave-6a-3br.jpg",
       "added": "22 Nov 2026"
-    },
-    {
-      "id": "441-e-12th-st-1f",
-      "name": "441 E 12th Street #1F",
-      "headline": "No-fee 3BR / 1BA, one flight up, at $6,500",
-      "rent": 6500,
-      "address": "441 E 12th St #1F, New York, NY 10009",
-      "neighborhood": "East Village",
-      "beds": 3,
-      "baths": 1,
-      "sqft": null,
-      "available": "Immediately (reposted 21 Dec 2026)",
-      "source": "RentHop / eXp Realty (Peter Fokas)",
-      "ref": "77601646",
-      "url": "https://www.renthop.com/listings/east-12th-street-3-bedroom/1f/77601646",
-      "why": "Three queen-size bedrooms with closets, renovated kitchen and strip hardwood floors for $2,167 each, no broker fee, 3 minutes from the L at 1st Ave.",
-      "note": "Earlier RentHop posts 77536584 (the previous board link) and 69419722 are marked leased/expired. Live again on RentHop 77600361 by Gerry Belizaire, Metropolitan Property Group, at the same $6,500, posted 15 Dec 2026; also reposted as 77579362. Same unit 441 East 12th Street #1F, three queen bedrooms. The Metropolitan Property Group post 77600361 is now marked leased/expired. Same unit live again on RentHop 77601646 by Peter Fokas, eXp Realty, listed as \"East 12th Street - 3 Bedroom\" #1F at the same $6,500, posted 21 Dec 2026; the photos match, including the same bathroom.",
-      "photo": "photos/441-e-12th-st-1f.jpg",
-      "added": "23 Nov 2026"
     },
     {
       "id": "401-e-13th-st-5w",
@@ -387,25 +311,6 @@
       "added": "16 Dec 2026"
     },
     {
-      "id": "e-12th-st-ave-a-2br",
-      "name": "E 12th Street & Avenue A 2BR",
-      "headline": "Newly renovated 2BR / 1BA brownstone, exposed brick, no fee, at $4,800",
-      "rent": 4800,
-      "address": "E 12th St & Ave A (between Ave A and Ave B), New York, NY 10009",
-      "neighborhood": "East Village",
-      "beds": 2,
-      "baths": 1,
-      "sqft": null,
-      "available": "Jan 1, 2027 move-in (posted 16 Dec 2026)",
-      "source": "RentHop / eXp Realty (Sean Mckenzie)",
-      "ref": "77513937",
-      "url": "https://www.renthop.com/listings/e-12th-st-and-ave-a-east-village/6/77513937",
-      "photo": "photos/e-12th-st-ave-a-2br.jpg",
-      "why": "$2,400 each. Newly renovated 2BR in a well-maintained East Village brownstone on E 12th between Avenue A and Avenue B, with exposed brick, high ceilings, strip hardwood floors and an open kitchen with stainless appliances. Both bedrooms fit queen beds and have closets plus overhead storage. No fee.",
-      "note": "Street number not shown. Likely the same apartment as the Avenue A & E 12th Street 2BR dropped on 16 Dec when Alta's post disappeared; this eXp post describes the same block, price and move-in date. Pets case by case. Confirm two real bedrooms on a tour.",
-      "added": "17 Dec 2026"
-    },
-    {
       "id": "195-spring-st-12",
       "name": "195 Spring Street #12",
       "headline": "SoHo 2BR / 1BA with exposed brick and windows in every room at $4,595",
@@ -423,44 +328,6 @@
       "why": "$2,298 each. Bright 2BR on Spring Street in SoHo, hardwood floors throughout, windows in every room, exposed brick wall in the open-concept living room, open kitchen. Heat and hot water included. Laundry in building. Steps from the A/C/E at Spring St.",
       "note": "Non-elevator walk-up. Exclusive listing with Howard Hanna NYC; also on Compass and Elliman (MLS RLS20130381). Open house Sat 19 Dec, 1-2:30 PM, by appointment. Photos are virtually staged. Confirm both bedrooms are real bedrooms on a tour.",
       "added": "18 Dec 2026"
-    },
-    {
-      "id": "e-14th-st-ave-a-4-2br",
-      "name": "E 14th Street & Avenue A #4",
-      "headline": "East Village 2BR / 1BA with terrace access, no fee, at $4,600",
-      "rent": 4600,
-      "address": "E 14th St & Avenue A #4, New York, NY 10009",
-      "neighborhood": "East Village",
-      "beds": 2,
-      "baths": 1,
-      "sqft": null,
-      "available": "Jan 15, 2027 (posted 18 Dec 2026)",
-      "source": "RentHop / eXp Realty (Sean Mckenzie)",
-      "ref": "77626068",
-      "url": "https://www.renthop.com/listings/e-14th-st-and-avenue-a-east-village/4/77626068",
-      "photo": "photos/e-14th-st-ave-a-4-2br.jpg",
-      "why": "$2,300 each. 2BR / 1BA near East 14th Street and Avenue A in the East Village, with terrace access and no fee. Two separate bedrooms show in the photos, one with exposed brick.",
-      "note": "Street number not shown. Different apartment from the Avenue A & E 14th Street 2BR already on the board (Alta) and from 520 E 14th St #4: the photos do not match. Same agent as the E 12th St & Avenue A 2BR, but a different unit. Description is only one line. Confirm two real bedrooms and the terrace on a tour.",
-      "added": "19 Dec 2026"
-    },
-    {
-      "id": "338-9th-ave-2",
-      "name": "338 9th Avenue #2",
-      "headline": "Chelsea 2BR / 1BA prewar walk-up at $4,400",
-      "rent": 4400,
-      "address": "338 9th Ave #2, New York, NY 10001",
-      "neighborhood": "Chelsea",
-      "beds": 2,
-      "baths": 1,
-      "sqft": null,
-      "available": "Feb 1, 2027 (posted 20 Dec 2026)",
-      "source": "RentHop / Weichert Properties (Zak Abdullah)",
-      "ref": "77602253",
-      "url": "https://www.renthop.com/listings/338-9th-avenue/2/77602253",
-      "photo": "photos/338-9th-ave-2.jpg",
-      "why": "$2,200 each. Renovated 2BR / 1BA in a 1920 prewar walk-up on 9th Avenue in north Chelsea, hardwood floors, updated kitchen, window AC. About a 5 minute walk to the A/C/E at 34th St-Penn Station.",
-      "note": "Exclusive listing with Weichert Properties (MLS RLS20129949), also on Compass. No pets allowed. The listing does not say whether there is a broker fee, so ask. One bedroom is shown in the photos; the second room has a window and closet. Confirm both bedrooms are real bedrooms on a tour.",
-      "added": "21 Dec 2026"
     }
   ]
 }
