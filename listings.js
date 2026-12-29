@@ -1,8 +1,8 @@
 window.TITO_DATA = {
   "title": "Tito Goes to NY",
   "tagline": "Downtown, 2 or 3 roommates, max $2,500 each",
-  "updated": "2026-12-26T08:06:10-05:00",
-  "updatedLabel": "26 Dec 2026, 8:06 AM ET",
+  "updated": "2026-12-29T08:07:37-05:00",
+  "updatedLabel": "29 Dec 2026, 8:07 AM ET",
   "perPerson": 2500,
   "empty": "Nothing in this filter.",
   "listings": [
@@ -102,6 +102,25 @@ window.TITO_DATA = {
       "added": "24 Aug 2026"
     },
     {
+      "id": "174-thompson-st-2rs",
+      "name": "174 Thompson Street #2RS",
+      "headline": "Greenwich Village 2BR / 1BA with two windowed bedrooms at $4,895",
+      "rent": 4895,
+      "address": "174 Thompson St #2RS, New York, NY 10012",
+      "neighborhood": "Greenwich Village",
+      "beds": 2,
+      "baths": 1,
+      "sqft": null,
+      "available": "Immediately (posted 28 Dec 2026)",
+      "source": "RentHop / Citywide Apartments (Jacob Chizner)",
+      "ref": "77662186",
+      "url": "https://www.renthop.com/listings/304/2rs/77662186",
+      "photo": "photos/174-thompson-st-2rs.jpg",
+      "why": "$2,448 each. Two separate windowed bedrooms, hardwood floors, high ceilings, dedicated living area, stainless appliances, windowed bathroom. No fee. Cats and dogs allowed. Near Washington Square Park and the West 4th Street trains.",
+      "note": "Exclusive listing with Citywide Apartments (Jacob Chizner) on RentHop. Posted 17 hours before the 29 Dec check. Description says two separate, windowed bedrooms, not a flex.",
+      "added": "29 Dec 2026"
+    },
+    {
       "id": "101-thompson-st-5",
       "name": "101 Thompson Street #5",
       "headline": "SoHo sponsor 2BR at the $4,995 cap",
@@ -195,25 +214,6 @@ window.TITO_DATA = {
       "why": "$2,365 each. Pets OK, modern kitchen, high-end finishes. Zumper tags it Greenwich Village.",
       "note": "Generic copy, street number hidden, priced well below median. Same listing family as E 13th #2C and E 14th #21. Tour to confirm two real bedrooms.",
       "added": "15 Nov 2026"
-    },
-    {
-      "id": "410-e-13th-st-5a",
-      "name": "410 E 13th Street #5A",
-      "headline": "Renovated 3BR / 1BA with washer/dryer, no fee, at $7,495",
-      "rent": 7495,
-      "address": "410 E 13th St #5A, New York, NY 10009",
-      "neighborhood": "East Village",
-      "beds": 3,
-      "baths": 1,
-      "sqft": null,
-      "available": "Immediately (reposted 7 Dec 2026)",
-      "source": "RentHop / Keller Williams NYC (David Snyder)",
-      "ref": "77076879",
-      "url": "https://www.renthop.com/listings/east-13th-street/5a/77076879",
-      "why": "Three true bedrooms, in-unit washer/dryer, exposed brick, virtual doorman and package room, a block from the L at 1st Ave.",
-      "note": "Earlier RentHop post 77044767 is marked leased/expired. Live again on RentHop 77076879 by David Snyder, Keller Williams NYC, at the same $7,495. Unit 5A copy says three true bedrooms. At the $2,498 per person cap.",
-      "photo": "photos/410-e-13th-st-5a.jpg",
-      "added": "22 Nov 2026"
     },
     {
       "id": "first-ave-6a-3br",
