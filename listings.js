@@ -1,8 +1,8 @@
 window.TITO_DATA = {
   "title": "Tito Goes to NY",
   "tagline": "Downtown, 2 or 3 roommates, max $2,500 each",
-  "updated": "2026-12-29T08:07:37-05:00",
-  "updatedLabel": "29 Dec 2026, 8:07 AM ET",
+  "updated": "2026-12-30T08:06:01-05:00",
+  "updatedLabel": "30 Dec 2026, 8:06 AM ET",
   "perPerson": 2500,
   "empty": "Nothing in this filter.",
   "listings": [
@@ -100,25 +100,6 @@ window.TITO_DATA = {
       "why": "Copy names two bedrooms and a 4-room layout. Hardwood, city views, live-in super. $2,375 each.",
       "note": "No dedicated listing URL this morning. Not StuyTown #9G.",
       "added": "24 Aug 2026"
-    },
-    {
-      "id": "174-thompson-st-2rs",
-      "name": "174 Thompson Street #2RS",
-      "headline": "Greenwich Village 2BR / 1BA with two windowed bedrooms at $4,895",
-      "rent": 4895,
-      "address": "174 Thompson St #2RS, New York, NY 10012",
-      "neighborhood": "Greenwich Village",
-      "beds": 2,
-      "baths": 1,
-      "sqft": null,
-      "available": "Immediately (posted 28 Dec 2026)",
-      "source": "RentHop / Citywide Apartments (Jacob Chizner)",
-      "ref": "77662186",
-      "url": "https://www.renthop.com/listings/304/2rs/77662186",
-      "photo": "photos/174-thompson-st-2rs.jpg",
-      "why": "$2,448 each. Two separate windowed bedrooms, hardwood floors, high ceilings, dedicated living area, stainless appliances, windowed bathroom. No fee. Cats and dogs allowed. Near Washington Square Park and the West 4th Street trains.",
-      "note": "Exclusive listing with Citywide Apartments (Jacob Chizner) on RentHop. Posted 17 hours before the 29 Dec check. Description says two separate, windowed bedrooms, not a flex.",
-      "added": "29 Dec 2026"
     },
     {
       "id": "101-thompson-st-5",
@@ -328,6 +309,44 @@ window.TITO_DATA = {
       "why": "$2,298 each. Bright 2BR on Spring Street in SoHo, hardwood floors throughout, windows in every room, exposed brick wall in the open-concept living room, open kitchen. Heat and hot water included. Laundry in building. Steps from the A/C/E at Spring St.",
       "note": "Non-elevator walk-up. Exclusive listing with Howard Hanna NYC; also on Compass and Elliman (MLS RLS20130381). Open house Sat 19 Dec, 1-2:30 PM, by appointment. Photos are virtually staged. Confirm both bedrooms are real bedrooms on a tour.",
       "added": "18 Dec 2026"
+    },
+    {
+      "id": "633-e-6th-st-4w",
+      "name": "633 East 6th Street #4W",
+      "headline": "East Village 2BR / 1BA with queen-size bedrooms at $4,700",
+      "rent": 4700,
+      "address": "633 E 6th St #4W, New York, NY 10009",
+      "neighborhood": "East Village",
+      "beds": 2,
+      "baths": 1,
+      "sqft": null,
+      "available": "Feb 1, 2027 (listed 29 Dec 2026)",
+      "source": "Compass (James Finelli) via Realtor.com",
+      "ref": "M42058-18110",
+      "url": "https://www.realtor.com/rentals/details/633-E-6th-St-Apt-4W_New-York_NY_10009_M42058-18110",
+      "photo": "photos/633-e-6th-st-4w.jpg",
+      "why": "$2,350 each. Renovated loft-like 2BR near Tompkins Square Park, with high ceilings, exposed brick, queen-size bedrooms, a spacious living room, and a renovated kitchen with stainless appliances and a dishwasher. Heat, water, and cooking gas included. Cats allowed.",
+      "note": "Listed by James Finelli and Beri Moni of Compass. Also on Compass. Photos are virtually staged and the listing says they are of a similar unit in the building. Personal guarantors or a third-party guarantor service required. Confirm both bedrooms are real bedrooms on a tour.",
+      "added": "30 Dec 2026"
+    },
+    {
+      "id": "waverly-pl-2202",
+      "name": "Waverly Place #2202",
+      "headline": "Greenwich Village true 3BR / 1BA with doorman at $6,700",
+      "rent": 6700,
+      "address": "Waverly Place #2202, New York, NY 10003",
+      "neighborhood": "Greenwich Village",
+      "beds": 3,
+      "baths": 1,
+      "sqft": 895,
+      "available": "Inquire (listed 3 Dec 2026)",
+      "source": "Zumper / Piere Michel (Jedidiah Lopez)",
+      "ref": "65250101",
+      "url": "https://www.zumper.com/listings/65250101/3-bedroom-greenwich-village-new-york-ny",
+      "photo": "photos/waverly-pl-2202.jpg",
+      "why": "$2,233 each. True 3BR / 1BA, 895 sq ft, on Waverly Place between Mercer and Greene. Doorman, elevator, onsite laundry, dishwasher, and cats and dogs allowed.",
+      "note": "Listed by Jedidiah Lopez of Piere Michel on Zumper. Street number not shown. Listing says model photos represent the apartment's finishes. One bath for three. Confirm all three bedrooms on a tour.",
+      "added": "30 Dec 2026"
     }
   ]
-};
+}
