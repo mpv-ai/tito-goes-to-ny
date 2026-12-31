@@ -1,8 +1,8 @@
 {
   "title": "Tito Goes to NY",
   "tagline": "Downtown, 2 or 3 roommates, max $2,500 each",
-  "updated": "2026-12-30T08:06:01-05:00",
-  "updatedLabel": "30 Dec 2026, 8:06 AM ET",
+  "updated": "2026-12-31T08:11:38-05:00",
+  "updatedLabel": "31 Dec 2026, 8:11 AM ET",
   "perPerson": 2500,
   "empty": "Nothing in this filter.",
   "listings": [
@@ -218,20 +218,20 @@
     {
       "id": "401-e-13th-st-5w",
       "name": "401 East 13th Street #5W",
-      "headline": "Freshly updated 3BR / 1BA at E 13th and First Ave, $7,200",
-      "rent": 7200,
+      "headline": "Freshly updated 3BR / 1BA at E 13th and First Ave, $7,100",
+      "rent": 7100,
       "address": "401 E 13th St #5W, New York, NY 10009",
       "neighborhood": "East Village",
       "beds": 3,
       "baths": 1,
       "sqft": null,
       "available": "Feb 1, 2027",
-      "source": "Metropolitan Property Group (Nicole Berman) via RentHop and Realtor.com",
-      "ref": "77600691",
-      "url": "https://www.renthop.com/listings/401-east-13th-street/5w/77600691",
+      "source": "Metropolitan Property Group (Gimi Allaraj) via RentHop",
+      "ref": "77536772",
+      "url": "https://www.renthop.com/listings/east-13th-street-1st-ave/5w/77536772",
       "photo": "photos/401-e-13th-st-5w.jpg",
-      "why": "$2,400 each. Three well-proportioned bedrooms, open kitchen, no fee, corner of E 13th and First Ave, one block to the L.",
-      "note": "Earlier RentHop post 77542438 (the previous board link) is marked leased/expired. Live again on RentHop 77600691 by Nicole Berman, Metropolitan Property Group, at the same $7,200, posted 16 Dec 2026, and on Realtor.com (for rent, updated 16 Dec 2026). Several other brokers repost the same unit at the same $7,200. Close to the $7,500 cap, one bath for three. Confirm layout on a tour.",
+      "why": "$2,367 each. Three well-proportioned bedrooms, open kitchen, no fee, corner of E 13th and First Ave, one block to the L.",
+      "note": "RentHop post 77600691 (Nicole Berman, Metropolitan Property Group) is marked leased/expired, and the Realtor.com page is off market. The same 3BR #5W is live again on RentHop 77536772 by Gimi Allaraj, Metropolitan Property Group, at $7,100, posted 31 Dec 2026, with the same photos and description. Other live reposts by Paris Shokirjonova (77536695) and Ko Aunthmu (77615661) still show $7,200. Close to the $7,500 cap, one bath for three. Confirm layout on a tour.",
       "added": "6 Dec 2026"
     },
     {
