@@ -1,8 +1,8 @@
 {
   "title": "Tito Goes to NY",
   "tagline": "Downtown, 2 or 3 roommates, max $2,500 each",
-  "updated": "2026-12-31T08:11:38-05:00",
-  "updatedLabel": "31 Dec 2026, 8:11 AM ET",
+  "updated": "2027-01-01T08:05:02-05:00",
+  "updatedLabel": "1 Jan 2027, 8:05 AM ET",
   "perPerson": 2500,
   "empty": "Nothing in this filter.",
   "listings": [
@@ -290,6 +290,25 @@
       "why": "$2,300 each. 2BR in a well-maintained East Village brownstone moments from Union Square, with polished strip hardwood floors and an open kitchen. Both bedrooms fit queen beds and have closets plus overhead storage. Laundry in unit, cats and dogs allowed, no fee.",
       "note": "Street number not shown. Same RentHop listing ID that previously showed the Avenue A & E 12th Street 2BR; that unit is gone and the page now shows this different apartment. Confirm two real bedrooms on a tour.",
       "added": "16 Dec 2026"
+    },
+    {
+      "id": "avenue-a-e-12th-st-2br",
+      "name": "Avenue A & E 12th Street 2BR",
+      "headline": "East Village 2BR / 1BA brownstone, queen-size bedrooms, no fee, at $4,600",
+      "rent": 4600,
+      "address": "Avenue A & E 12th St, New York, NY 10009",
+      "neighborhood": "East Village",
+      "beds": 2,
+      "baths": 1,
+      "sqft": null,
+      "available": "Jan 15 move-in (posted 31 Dec 2026)",
+      "source": "RentHop / Alta Real Estate (Lisa Louis)",
+      "ref": "77684873",
+      "url": "https://www.renthop.com/listings/avenue-a-east-12th-street/na/77684873",
+      "photo": "photos/avenue-a-e-12th-st-2br.jpg",
+      "why": "$2,300 each. True 2BR in a well-maintained East Village brownstone near Union Square, with two queen-size bedrooms that each have closets and overhead storage, a renovated open kitchen with stainless appliances, a spacious living area, and polished hardwood floors. Cats and dogs welcome, no fee.",
+      "note": "Relisted on RentHop by Lisa Louis of Alta Real Estate. Same photos as the Avenue A & E 12th Street 2BR that was on the board in December at $4,800 and dropped on 16 Dec when that post disappeared. Street number not shown. Confirm both bedrooms are real bedrooms on a tour.",
+      "added": "1 Jan 2027"
     },
     {
       "id": "195-spring-st-12",
